@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Apex Center</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap');
+
+  :root {
+    --bg: #0d0d0f;
+    --surface: #141417;
+    --border: #1e1e24;
+    --accent: #e53935;
+    --text: #e8e8f0;
+    --muted: #6b6b80;
+    --heading: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 0;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #fff;
+  }
+
+  .logo-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--heading);
+  }
+
+  .hero {
+    padding: 56px 0 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 48px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(229,57,53,0.12);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--heading);
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+
+  .meta {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .meta span { color: var(--text); }
+
+  section { margin-bottom: 40px; }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--heading);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: '';
+    display: inline-block;
+    width: 3px;
+    height: 18px;
+    background: var(--accent);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  p { color: var(--text); margin-bottom: 10px; }
+
+  ul { padding-left: 20px; color: var(--text); }
+  ul li { margin-bottom: 6px; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-top: 8px;
+  }
+
+  .highlight {
+    background: rgba(229,57,53,0.07);
+    border: 1px solid rgba(229,57,53,0.2);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: 14px;
+  }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    margin-top: 64px;
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-inner p { color: var(--muted); font-size: 13px; margin: 0; }
+
+  .footer-inner a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+  }
+
+  .footer-inner a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="logo" href="#">
+      <div class="logo-mark">A</div>
+      <span class="logo-name">Apex Center</span>
+    </a>
+  </div>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <div class="badge">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: <span>June 2025</span> &nbsp;·&nbsp; Effective immediately upon use</p>
+  </div>
+
+  <div class="highlight">
+    We believe in minimal data collection. Apex Center only stores what is strictly necessary for the bot to function.
+  </div>
+
+  <section>
+    <h2>What We Collect</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Discord User IDs</strong> — to identify users in tickets and actions.</li>
+        <li><strong>Discord Server IDs</strong> — to scope bot functionality per server.</li>
+        <li><strong>Ticket content</strong> — messages inside support tickets, stored temporarily for transcripts.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>What We Do Not Collect</h2>
+    <div class="card">
+      <ul>
+        <li>Real names, email addresses, or phone numbers.</li>
+        <li>Payment or financial information.</li>
+        <li>Messages outside of ticket channels.</li>
+        <li>Any data from direct messages.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>How We Use Data</h2>
+    <p>Collected data is used solely to operate the bot's features: ticket management, subscribe verification, and staff tools. Data is never sold, shared, or used for advertising.</p>
+  </section>
+
+  <section>
+    <h2>Data Retention</h2>
+    <p>Ticket transcripts are stored only as long as necessary. User IDs and server IDs are retained for as long as the bot remains in the server. Upon removal of the bot, associated data is deleted.</p>
+  </section>
+
+  <section>
+    <h2>Third Parties</h2>
+    <p>Apex Center does not share your data with any third parties. The bot operates on Discord's platform and is subject to <a href="https://discord.com/privacy" target="_blank" style="color:var(--accent);text-decoration:none;">Discord's Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Your Rights</h2>
+    <p>You may request deletion of any data associated with your Discord account at any time by contacting us through our Discord server.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>For privacy-related requests, reach out through our Discord server.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <p>© 2025 Apex Center. All rights reserved.</p>
+      <a href="tos.html">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
